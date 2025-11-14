@@ -1,0 +1,28 @@
+plugins = []
+headers = []
+redirects = []
+
+[functions]
+
+[functions."*"]
+
+[build]
+publish = "F:\\ItJustWorks\\Pythonjutsu\\koszerics\\Metoda\\okno-johari_-twoja-kosmiczna-odyseja\\dist"
+publishOrigin = "ui"
+commandOrigin = "ui"
+base = "F:\\ItJustWorks\\Pythonjutsu\\koszerics\\Metoda\\okno-johari_-twoja-kosmiczna-odyseja"
+command = "npm run build"
+
+[build.environment]
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]
